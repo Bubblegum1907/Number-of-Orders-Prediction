@@ -1,0 +1,57 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# === Virtual Environment ===
+venv/
+.env/
+.venv/
+
+# === IDEs and Editors ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === Logs and Cache ===
+*.log
+*.tmp
+*.cache/
+*.bak
+.DS_Store
+
+# === Data Files ===
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# === Outputs and Artifacts ===
+order_predictor.pkl
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# === Jupyter Notebook Checkpoints ===
+.ipynb_checkpoints/
+
+# === OS Files ===
+Thumbs.db
+desktop.ini
+
+# === Build / Distribution ===
+build/
+dist/
+*.egg-info/
+
+# === Misc ===
+temp/
+output/
